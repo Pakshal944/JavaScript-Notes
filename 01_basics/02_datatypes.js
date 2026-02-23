@@ -1,0 +1,24 @@
+"use strict" //treat all JS code as newer version
+
+//alert( 3 + 3) //we are using nodejs not browser
+console.log(3
+    +
+    3
+); //code readability should be high
+console.log("Pakshal");
+
+let name = "Pakshal"
+let age = 21
+let isloggedIn = false
+
+// number => 2 to power 53
+// string => " ", ' ', ` `
+// boolean => true/false
+//bigint => 2 to power 53 + 1
+//null => standalone value
+//undefined =>
+//symbol => unique
+
+console.log(typeof undefined);
+console.log(typeof null);
+
